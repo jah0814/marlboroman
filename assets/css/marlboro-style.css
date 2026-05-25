@@ -1,0 +1,407 @@
+/* Marlboro Red & White Theme */
+:root {
+    --marlboro-red: #CC0000;
+    --marlboro-red-dark: #990000;
+    --marlboro-red-light: #ffebee;
+    --marlboro-white: #FFFFFF;
+    --marlboro-gray: #f4f4f4;
+    --marlboro-dark: #333333;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background: var(--marlboro-gray);
+    color: var(--marlboro-dark);
+}
+
+/* Navigation Styles */
+.navbar {
+    background: var(--marlboro-white);
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    padding: 15px 0;
+}
+
+.navbar-brand {
+    font-size: 28px;
+    font-weight: bold;
+    color: var(--marlboro-red) !important;
+    letter-spacing: 2px;
+}
+
+.nav-link {
+    color: var(--marlboro-dark) !important;
+    font-weight: 500;
+    margin: 0 10px;
+    transition: all 0.3s;
+}
+
+.nav-link:hover {
+    color: var(--marlboro-red) !important;
+}
+
+/* Button Styles */
+.btn-marlboro {
+    background: var(--marlboro-red);
+    color: var(--marlboro-white);
+    border: none;
+    padding: 10px 25px;
+    border-radius: 30px;
+    font-weight: bold;
+    transition: all 0.3s;
+}
+
+.btn-marlboro:hover {
+    background: var(--marlboro-red-dark);
+    color: var(--marlboro-white);
+    transform: translateY(-2px);
+}
+
+.btn-outline-marlboro {
+    border: 2px solid var(--marlboro-red);
+    color: var(--marlboro-red);
+    background: transparent;
+    padding: 8px 20px;
+    border-radius: 30px;
+    font-weight: bold;
+    transition: all 0.3s;
+}
+
+.btn-outline-marlboro:hover {
+    background: var(--marlboro-red);
+    color: var(--marlboro-white);
+}
+
+/* Sidebar Styles */
+.sidebar {
+    background: var(--marlboro-red);
+    min-height: 100vh;
+    color: var(--marlboro-white);
+}
+
+.sidebar a {
+    color: var(--marlboro-white);
+    text-decoration: none;
+    display: block;
+    padding: 15px 20px;
+    transition: all 0.3s;
+}
+
+.sidebar a:hover {
+    background: var(--marlboro-red-dark);
+    padding-left: 30px;
+}
+
+.sidebar a.active {
+    background: var(--marlboro-red-dark);
+    border-left: 4px solid var(--marlboro-white);
+}
+
+/* Card Styles */
+.card {
+    border: none;
+    border-radius: 15px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    transition: all 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 20px rgba(204,0,0,0.15);
+}
+
+.card-header {
+    background: var(--marlboro-white);
+    border-bottom: 2px solid var(--marlboro-red);
+    border-radius: 15px 15px 0 0 !important;
+    font-weight: bold;
+}
+
+/* Stat Cards */
+.stat-card {
+    background: var(--marlboro-white);
+    border-radius: 15px;
+    padding: 20px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    transition: all 0.3s;
+    cursor: pointer;
+}
+
+.stat-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+}
+
+.stat-icon {
+    font-size: 40px;
+    color: var(--marlboro-red);
+    opacity: 0.7;
+}
+
+/* Table Styles */
+.table {
+    background: var(--marlboro-white);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.table thead th {
+    background: var(--marlboro-red);
+    color: var(--marlboro-white);
+    border: none;
+    padding: 12px;
+}
+
+.table tbody tr:hover {
+    background: var(--marlboro-red-light);
+}
+
+/* Status Badges */
+.badge-status {
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.status-In-Stock {
+    background: #d4edda;
+    color: #155724;
+}
+
+.status-Low-Stock {
+    background: #fff3cd;
+    color: #856404;
+}
+
+.status-Out-of-Stock {
+    background: #f8d7da;
+    color: #721c24;
+}
+
+/* Form Styles */
+.form-control, .form-select {
+    border-radius: 10px;
+    border: 2px solid #e0e0e0;
+    padding: 10px 15px;
+    transition: all 0.3s;
+}
+
+.form-control:focus, .form-select:focus {
+    border-color: var(--marlboro-red);
+    box-shadow: 0 0 0 0.2rem rgba(204,0,0,0.25);
+}
+
+/* Login Page */
+.login-container {
+    max-width: 450px;
+    margin: auto;
+}
+
+.login-card {
+    background: var(--marlboro-white);
+    border-radius: 20px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+    overflow: hidden;
+    animation: slideUp 0.5s ease-out;
+}
+
+.login-header {
+    background: var(--marlboro-red);
+    color: var(--marlboro-white);
+    text-align: center;
+    padding: 30px;
+}
+
+.login-header i {
+    font-size: 60px;
+    margin-bottom: 10px;
+}
+
+.login-body {
+    padding: 40px;
+}
+
+/* Hero Section */
+.hero-section {
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1558981806-ec527fa84c39?w=1200');
+    background-size: cover;
+    background-position: center;
+    height: 80vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: var(--marlboro-white);
+}
+
+.hero-content h1 {
+    font-size: 64px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+}
+
+.hero-content p {
+    font-size: 20px;
+    margin-bottom: 30px;
+}
+
+/* Feature Cards */
+.feature-card {
+    border: none;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transition: all 0.3s;
+    cursor: pointer;
+    background: var(--marlboro-white);
+}
+
+.feature-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 25px rgba(204,0,0,0.2);
+}
+
+.feature-card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+.feature-card .card-body {
+    padding: 20px;
+}
+
+.feature-card .card-title {
+    color: var(--marlboro-red);
+    font-weight: bold;
+    font-size: 24px;
+}
+
+/* Footer */
+.footer {
+    background: #111;
+    color: var(--marlboro-white);
+    padding: 40px 0;
+    margin-top: 50px;
+}
+
+.footer a {
+    color: var(--marlboro-white);
+    text-decoration: none;
+    transition: all 0.3s;
+}
+
+.footer a:hover {
+    color: var(--marlboro-red);
+}
+
+/* Modal Styles */
+.modal-header {
+    background: var(--marlboro-red);
+    color: var(--marlboro-white);
+}
+
+.modal-header .btn-close {
+    filter: brightness(0) invert(1);
+}
+
+/* Animations */
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(50px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.fade-in {
+    animation: fadeIn 0.6s ease-out;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .hero-content h1 {
+        font-size: 36px;
+    }
+    
+    .hero-content p {
+        font-size: 16px;
+    }
+    
+    .sidebar {
+        min-height: auto;
+    }
+    
+    .stat-card {
+        margin-bottom: 15px;
+    }
+}
+
+/* Dashboard Specific */
+.dashboard-widget {
+    background: var(--marlboro-white);
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+.chart-container {
+    background: var(--marlboro-white);
+    border-radius: 10px;
+    padding: 20px;
+    margin-top: 20px;
+}
+
+/* Print Styles */
+@media print {
+    .sidebar, .navbar, .btn, .action-btns {
+        display: none !important;
+    }
+    
+    .col-md-10 {
+        width: 100% !important;
+    }
+    
+    body {
+        background: white;
+    }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: var(--marlboro-gray);
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--marlboro-red);
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: var(--marlboro-red-dark);
+}
